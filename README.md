@@ -2,6 +2,8 @@
 
 Vue 3 + JavaScript task management dashboard with CRUD, filtering, and local persistence.
 
+**Live demo:** https://task-management-lac-eta.vercel.app/
+
 ## Stack
 
 - Vue 3 (Composition API, `<script setup>`)
@@ -12,7 +14,6 @@ Vue 3 + JavaScript task management dashboard with CRUD, filtering, and local per
 ## Setup
 
 ```bash
-cd task-dashboard
 npm install
 npm run dev
 ```
